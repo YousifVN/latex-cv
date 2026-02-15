@@ -1,0 +1,69 @@
+\documentclass[11pt,a4paper,sans]{moderncv}
+
+% ModernCV themes
+\moderncvstyle{classic} % Options: 'casual', 'classic', 'oldstyle', 'banking'
+\moderncvcolor{blue}    % Options: 'blue', 'orange', 'green', 'red', 'purple', 'grey'
+
+% Character encoding
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern} % Enhances the sans-serif font quality
+\renewcommand{\familydefault}{\sfdefault} % Explicitly force sans-serif everywhere
+
+% Adjust the page margins to fit one page
+\usepackage[scale=0.88, top=1.2cm, bottom=1.2cm]{geometry}
+
+% Increase the width of the date column to prevent wrapping
+\setlength{\hintscolumnwidth}{4.1cm} 
+
+% --- NAME STYLE CUSTOMIZATION ---
+% Set font size (slightly reduced to 28pt to ensure it fits on one line) and make it BOLD
+\renewcommand*{\namefont}{\fontsize{28}{32}\bfseries\upshape}
+
+% Personal Data
+% Combined full name into the first argument to force it onto a single line
+\name{\textcolor{black}{Yousif Mahmood Abdulghani}}{} 
+\title{Frontend Developer} 
+\address{Al Dora, Baghdad, Iraq}{}{} % Address on one line
+\phone[mobile]{077x xxx xxxx}
+\email{yousifmahmood995@gmail.com}
+\social[linkedin]{yousifvn}
+\social[github]{YousifVN}
+
+\begin{document}
+
+\makecvtitle
+
+% Reduced vertical space after title to ensure 1-page fit
+\vspace*{-1.0em}
+
+\section{\textbf{Summary}}
+Passionate Frontend Developer with a strong command of \textbf{Vue.js}, \textbf{Nuxt.js}, \textbf{TypeScript}, and \textbf{Tailwind CSS}. Proven ability to craft responsive, user-centric interfaces while leveraging a solid background in backend technologies to ensure seamless API integration and system performance. Eager to deliver modern web solutions that prioritize user experience and code quality.
+
+\vspace{3mm} % Added breathing space
+\section{\textbf{Experience}}
+
+\cventry{Sep 2025--Present}{Full Stack Web Developer}{Advance Achievement}{Al-Saydiya, Baghdad}{}{Promoted to Full Stack Developer while remaining frontend-focused. I continue to collaborate closely with the team but now leverage full-stack skills to independently unblock backend dependencies, ensuring faster feature delivery and smoother iteration cycles whenever necessary. \newline \textbf{Stack:} .NET Core, C\#, PostgreSQL, Vue.js, Nuxt.js, TypeScript, Tailwind CSS.}
+
+\cventry{Jun 2025--Sep 2025}{Frontend Developer}{Advance Achievement}{Al-Saydiya, Baghdad}{}{Specialized in building dynamic, single-page applications (SPAs), enhancing application performance, and translating UI/UX wireframes into interactive reusable code components. \newline \textbf{Stack:} Vue.js, Nuxt.js, TypeScript, Tailwind CSS.}
+
+\cventry{Sep 2024--Jun 2025}{Frontend Developer}{HSA}{Jadirya, Baghdad}{}{Working on Mawared, a web-based ERP system, customizing features and refining front-end development to meet clients requests and enhance user experience. \newline \textbf{Stack:} Vue.js, Nuxt.js, TypeScript, Tailwind CSS.}
+
+\cventry{Jun 2024--Aug 2024}{Full Stack Web Developer (Internship)}{Mars Team}{Outer Karrada, Baghdad}{}{During my internship I worked on both frontend and backend development. I built responsive user interfaces, optimized APIs, and managed database design, all while sharpening my problem-solving skills and improving in system analysis. \newline \textbf{Stack:} JavaScript, Laravel, PHP, MySQL.}
+
+\vspace{3mm} % Added breathing space
+\section{\textbf{Technical Skills}}
+
+\cvitem{Languages}{\textbf{TypeScript}, \textbf{JavaScript}, C\#.}
+\cvitem{Frontend}{\textbf{Vue.js, Nuxt.js, TypeScript, Tailwind CSS.}}
+\cvitem{Backend}{.NET Core, EF Core, PostgreSQL.}
+\cvitem{Tools}{Git and Github, Docker.}
+\cvitem{Concepts}{Responsive Design, SPA Architecture, State Management.}
+
+\vspace{3mm} % Added breathing space
+\section{\textbf{Education}}
+
+\cventry{2023--2027}{Bachelor's Degree, Computer Engineering}{University of Baghdad}{Baghdad}{}{Expected Graduation: July 2027.}
+
+\cventry{Nov 2023--Feb 2024}{CS50x: Computer Science}{Harvard University}{Remote}{}{Introduction to computer science, Algorithms, and Data Structures.}
+
+\end{document}
